@@ -1552,6 +1552,21 @@
         "url": "https://www.strava.com/activities/21147181254"
       },
       "note": ""
+    },
+    {
+      "date": "2026-11-28",
+      "planKey": null,
+      "status": "extra",
+      "strava": {
+        "id": "21160901408",
+        "type": "Hike",
+        "name": "Afternoon Hike",
+        "movingTime": 4590,
+        "distance": 3980.2,
+        "avgHr": null,
+        "url": "https://www.strava.com/activities/21160901408"
+      },
+      "note": ""
     }
   ]
 }
