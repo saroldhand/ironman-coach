@@ -1589,6 +1589,35 @@
         "url": "https://www.strava.com/activities/21168533059"
       },
       "note": ""
+    },
+    {
+      "date": "2026-11-30",
+      "planKey": "bridge:4:mon:run",
+      "status": "missed",
+      "strava": null,
+      "note": ""
+    },
+    {
+      "date": "2026-11-30",
+      "planKey": "bridge:4:mon:strength",
+      "status": "missed",
+      "strava": null,
+      "note": ""
+    },
+    {
+      "date": "2026-11-30",
+      "planKey": null,
+      "status": "extra",
+      "strava": {
+        "id": "21178589828",
+        "type": "Hike",
+        "name": "Morning Hike",
+        "movingTime": 7764,
+        "distance": 7855.86,
+        "avgHr": null,
+        "url": "https://www.strava.com/activities/21178589828"
+      },
+      "note": ""
     }
   ]
 }
