@@ -1618,6 +1618,13 @@
         "url": "https://www.strava.com/activities/21178589828"
       },
       "note": ""
+    },
+    {
+      "date": "2026-12-02",
+      "planKey": "bridge:4:wed:swim",
+      "status": "missed",
+      "strava": null,
+      "note": ""
     }
   ]
 }
