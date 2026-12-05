@@ -1632,6 +1632,13 @@
       "status": "missed",
       "strava": null,
       "note": ""
+    },
+    {
+      "date": "2026-12-04",
+      "planKey": "bridge:4:fri:swim",
+      "status": "missed",
+      "strava": null,
+      "note": ""
     }
   ]
 }
