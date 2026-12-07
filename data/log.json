@@ -1646,6 +1646,13 @@
       "status": "missed",
       "strava": null,
       "note": ""
+    },
+    {
+      "date": "2026-12-06",
+      "planKey": "bridge:4:sun:run",
+      "status": "missed",
+      "strava": null,
+      "note": ""
     }
   ]
 }
