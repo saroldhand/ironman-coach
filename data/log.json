@@ -1674,6 +1674,13 @@
       "status": "missed",
       "strava": null,
       "note": ""
+    },
+    {
+      "date": "2026-12-08",
+      "planKey": "arc:1:tue:bike",
+      "status": "missed",
+      "strava": null,
+      "note": ""
     }
   ]
 }
