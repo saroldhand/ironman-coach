@@ -1681,6 +1681,13 @@
       "status": "missed",
       "strava": null,
       "note": ""
+    },
+    {
+      "date": "2026-12-09",
+      "planKey": "arc:1:wed:swim",
+      "status": "missed",
+      "strava": null,
+      "note": ""
     }
   ]
 }
