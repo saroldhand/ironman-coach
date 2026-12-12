@@ -1703,6 +1703,21 @@
         "url": "https://www.strava.com/activities/21302108386"
       },
       "note": ""
+    },
+    {
+      "date": "2026-12-11",
+      "planKey": "arc:1:fri:swim",
+      "status": "partial",
+      "strava": {
+        "id": "21309642822",
+        "type": "Swim",
+        "name": "Morning Swim",
+        "movingTime": 2592,
+        "distance": 1303,
+        "avgHr": null,
+        "url": "https://www.strava.com/activities/21309642822"
+      },
+      "note": ""
     }
   ]
 }
