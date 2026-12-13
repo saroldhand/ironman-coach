@@ -1718,6 +1718,13 @@
         "url": "https://www.strava.com/activities/21309642822"
       },
       "note": ""
+    },
+    {
+      "date": "2026-12-12",
+      "planKey": "arc:1:sat:bike",
+      "status": "missed",
+      "strava": null,
+      "note": ""
     }
   ]
 }
