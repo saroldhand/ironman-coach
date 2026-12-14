@@ -1725,6 +1725,21 @@
       "status": "missed",
       "strava": null,
       "note": ""
+    },
+    {
+      "date": "2026-12-13",
+      "planKey": "arc:1:sun:run",
+      "status": "done",
+      "strava": {
+        "id": "21337442132",
+        "type": "Run",
+        "name": "Afternoon Run",
+        "movingTime": 2842,
+        "distance": 5918.35,
+        "avgHr": null,
+        "url": "https://www.strava.com/activities/21337442132"
+      },
+      "note": ""
     }
   ]
 }
