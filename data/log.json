@@ -1740,6 +1740,50 @@
         "url": "https://www.strava.com/activities/21337442132"
       },
       "note": ""
+    },
+    {
+      "date": "2026-12-14",
+      "planKey": "arc:2:mon:run",
+      "status": "missed",
+      "strava": null,
+      "note": ""
+    },
+    {
+      "date": "2026-12-14",
+      "planKey": "arc:2:mon:swim",
+      "status": "missed",
+      "strava": null,
+      "note": ""
+    },
+    {
+      "date": "2026-12-14",
+      "planKey": null,
+      "status": "extra",
+      "strava": {
+        "id": "21346791542",
+        "type": "Ride",
+        "name": "Afternoon Ride",
+        "movingTime": 1154,
+        "distance": 0,
+        "avgHr": null,
+        "url": "https://www.strava.com/activities/21346791542"
+      },
+      "note": ""
+    },
+    {
+      "date": "2026-12-14",
+      "planKey": "arc:2:mon:strength",
+      "status": "done",
+      "strava": {
+        "id": "21346791544",
+        "type": "Workout",
+        "name": "Afternoon Workout",
+        "movingTime": 1901,
+        "distance": 0,
+        "avgHr": null,
+        "url": "https://www.strava.com/activities/21346791544"
+      },
+      "note": ""
     }
   ]
 }
