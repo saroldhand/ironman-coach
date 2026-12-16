@@ -1784,6 +1784,13 @@
         "url": "https://www.strava.com/activities/21346791544"
       },
       "note": ""
+    },
+    {
+      "date": "2026-12-15",
+      "planKey": "arc:2:tue:bike",
+      "status": "missed",
+      "strava": null,
+      "note": ""
     }
   ]
 }
