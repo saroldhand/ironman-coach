@@ -1791,6 +1791,28 @@
       "status": "missed",
       "strava": null,
       "note": ""
+    },
+    {
+      "date": "2026-12-16",
+      "planKey": "arc:2:wed:swim",
+      "status": "missed",
+      "strava": null,
+      "note": ""
+    },
+    {
+      "date": "2026-12-16",
+      "planKey": null,
+      "status": "extra",
+      "strava": {
+        "id": "21370599385",
+        "type": "Ride",
+        "name": "Afternoon Ride",
+        "movingTime": 2066,
+        "distance": 0,
+        "avgHr": null,
+        "url": "https://www.strava.com/activities/21370599385"
+      },
+      "note": ""
     }
   ]
 }
