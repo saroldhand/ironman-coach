@@ -1813,6 +1813,21 @@
         "url": "https://www.strava.com/activities/21370599385"
       },
       "note": ""
+    },
+    {
+      "date": "2026-12-17",
+      "planKey": "arc:2:thu:run",
+      "status": "done",
+      "strava": {
+        "id": "21377228754",
+        "type": "Run",
+        "name": "Morning Run",
+        "movingTime": 2482,
+        "distance": 5535.86,
+        "avgHr": null,
+        "url": "https://www.strava.com/activities/21377228754"
+      },
+      "note": ""
     }
   ]
 }
