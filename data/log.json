@@ -1865,6 +1865,27 @@
         "url": "https://www.strava.com/activities/21415037911"
       },
       "note": ""
+    },
+    {
+      "date": "2026-12-21",
+      "planKey": "arc:3:mon:run",
+      "status": "missed",
+      "strava": null,
+      "note": ""
+    },
+    {
+      "date": "2026-12-21",
+      "planKey": "arc:3:mon:strength",
+      "status": "missed",
+      "strava": null,
+      "note": ""
+    },
+    {
+      "date": "2026-12-21",
+      "planKey": "arc:3:mon:swim",
+      "status": "missed",
+      "strava": null,
+      "note": ""
     }
   ]
 }
