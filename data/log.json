@@ -1900,6 +1900,13 @@
       "status": "missed",
       "strava": null,
       "note": ""
+    },
+    {
+      "date": "2026-12-24",
+      "planKey": "arc:3:thu:run",
+      "status": "missed",
+      "strava": null,
+      "note": ""
     }
   ]
 }
