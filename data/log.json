@@ -1928,6 +1928,27 @@
       "status": "missed",
       "strava": null,
       "note": ""
+    },
+    {
+      "date": "2026-12-28",
+      "planKey": "arc:4:mon:run",
+      "status": "missed",
+      "strava": null,
+      "note": ""
+    },
+    {
+      "date": "2026-12-28",
+      "planKey": "arc:4:mon:strength",
+      "status": "missed",
+      "strava": null,
+      "note": ""
+    },
+    {
+      "date": "2026-12-28",
+      "planKey": "arc:4:mon:swim",
+      "status": "missed",
+      "strava": null,
+      "note": ""
     }
   ]
 }
