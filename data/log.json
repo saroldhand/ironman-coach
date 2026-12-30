@@ -1953,8 +1953,16 @@
     {
       "date": "2026-12-29",
       "planKey": "arc:4:tue:bike",
-      "status": "missed",
-      "strava": null,
+      "status": "done",
+      "strava": {
+        "id": "21524962862",
+        "type": "Ride",
+        "name": "Evening Ride",
+        "movingTime": 3078,
+        "distance": 0,
+        "avgHr": null,
+        "url": "https://www.strava.com/activities/21524962862"
+      },
       "note": ""
     }
   ]
