@@ -1964,6 +1964,13 @@
         "url": "https://www.strava.com/activities/21524962862"
       },
       "note": ""
+    },
+    {
+      "date": "2026-12-30",
+      "planKey": "arc:4:wed:swim",
+      "status": "missed",
+      "strava": null,
+      "note": ""
     }
   ]
 }
