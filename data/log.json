@@ -1971,6 +1971,28 @@
       "status": "missed",
       "strava": null,
       "note": ""
+    },
+    {
+      "date": "2026-12-31",
+      "planKey": "arc:4:thu:run",
+      "status": "missed",
+      "strava": null,
+      "note": ""
+    },
+    {
+      "date": "2026-12-31",
+      "planKey": null,
+      "status": "extra",
+      "strava": {
+        "id": "21536012974",
+        "type": "Swim",
+        "name": "Morning Swim",
+        "movingTime": 1341,
+        "distance": 640.1,
+        "avgHr": null,
+        "url": "https://www.strava.com/activities/21536012974"
+      },
+      "note": ""
     }
   ]
 }
