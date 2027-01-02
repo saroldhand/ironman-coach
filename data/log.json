@@ -1993,6 +1993,13 @@
         "url": "https://www.strava.com/activities/21536012974"
       },
       "note": ""
+    },
+    {
+      "date": "2027-01-01",
+      "planKey": "arc:4:fri:swim",
+      "status": "missed",
+      "strava": null,
+      "note": ""
     }
   ]
 }
